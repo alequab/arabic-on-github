@@ -4,7 +4,7 @@
 
 &rlm;[English](#hardware-and-ai-glossary) · [مسرد المصطلحات](glossary.md) · [المساهمة](../CONTRIBUTING.md)
 
-هذا المسرد لمن يكتب بالعربية عن معالج الرسوميات وما يعمل عليه: النوى، والذاكرة، وصيغ الأعداد، وتشغيل نماذج الذكاء الاصطناعي، والرموز والوكلاء والتخزين المؤقت فيها. وهو على طريقة [مسرد المصطلحات](glossary.md): لكل مصطلح إنجليزي كلمة عربية واحدة، ومعها معناها، والكلمات الأخرى التي رأيناها، ومصادرها، وحالها. وقد بحثنا عن كل مصطلح في كل مصادر المسرد الأول التي تتناول الحاسوب، وزدنا مصادر أخرى نذكرها أدناه. فإن عرفت كلمة أصح أو مصدرًا أوثق، [فافتح مشكلة «مصطلح»](https://github.com/alequab/al-arabiya-arabic-on-github/issues/new?template=term.yml).
+هذا المسرد لمن يكتب بالعربية عن معالج الرسوميات وما يعمل عليه: النوى، والذاكرة، وصيغ الأعداد، وتشغيل نماذج الذكاء الاصطناعي، والرموز والوكلاء والتخزين المؤقت فيها. وهو على طريقة [مسرد المصطلحات](glossary.md): لكل مصطلح إنجليزي كلمة عربية واحدة، ومعها معناها، والكلمات الأخرى التي رأيناها، ومصادرها، وحالها. وقد بحثنا عن كل مصطلح في كل مصادر المسرد الأول التي تتناول الحاسوب، وزدنا مصادر أخرى نذكرها أدناه. فإن عرفت كلمة أصح أو مصدرًا أوثق، [فافتح مشكلة «مصطلح»](https://github.com/alequab/arabic-on-github/issues/new?template=term.yml).
 
 ### الحال
 
@@ -167,7 +167,7 @@ The Arabic words for writing about graphics processors and what runs on them: co
 running AI models, with their tokens, agents and caching. It works like the [main glossary](glossary.md#glossary): one Arabic word per English term, with its
 meaning (in Arabic), other words seen, sources and a status. Each term was looked up in every source of the main
 glossary that covers computing, and we added the new sources listed below. If you know a better word or a stronger source,
-[open a "Term" issue](https://github.com/alequab/al-arabiya-arabic-on-github/issues/new?template=term.yml).
+[open a "Term" issue](https://github.com/alequab/arabic-on-github/issues/new?template=term.yml).
 
 Status: ✔ agreed (at least one source) · ○ in use, no source found yet · ✎ chosen over another word: the other words
 in its row are not used, and the reason is under «لماذا هذه الكلمات» (Why these words).

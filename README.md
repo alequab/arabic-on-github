@@ -120,8 +120,8 @@ GitHub هو الموقع الذي تُعرض عليه هذه الصفحة.
 </div>
 
 ```powershell
-git clone https://github.com/alequab/al-arabiya-arabic-on-github
-cd al-arabiya-arabic-on-github
+git clone https://github.com/alequab/arabic-on-github
+cd arabic-on-github
 python code/check_arabic_md.py PATH/TO/README.md
 python code/check_arabic_md.py --fix PATH/TO/README.md
 ```
@@ -154,7 +154,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: alequab/al-arabiya-arabic-on-github@main
+      - uses: alequab/arabic-on-github@main
         with:
           paths: README.md
 ```
@@ -308,8 +308,8 @@ The tools need Python 3.10 or newer and no extra packages. Clone the repo, then 
 line and the reason for each problem, and with `--fix` it repairs most of them in the file itself:
 
 ```powershell
-git clone https://github.com/alequab/al-arabiya-arabic-on-github
-cd al-arabiya-arabic-on-github
+git clone https://github.com/alequab/arabic-on-github
+cd arabic-on-github
 python code/check_arabic_md.py PATH/TO/README.md
 python code/check_arabic_md.py --fix PATH/TO/README.md
 ```
@@ -339,7 +339,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: alequab/al-arabiya-arabic-on-github@main
+      - uses: alequab/arabic-on-github@main
         with:
           paths: README.md
 ```

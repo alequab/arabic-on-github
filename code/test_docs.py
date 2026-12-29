@@ -18,7 +18,7 @@ sys.path.insert(0, str(ROOT / "code"))
 from check_arabic_md import FENCE, MUTE  # noqa: E402
 
 PAGES = sorted(p for p in ROOT.rglob("*.md") if not {".git", ".tmp", "node_modules"} & set(p.relative_to(ROOT).parts))
-REPO = "https://github.com/alequab/al-arabiya-arabic-on-github/blob/main/"
+REPO = "https://github.com/alequab/arabic-on-github/blob/main/"
 LINK = re.compile(r"\]\(([^)\s]+)\)|<(?:a|img|source)\b[^>]*?\b(?:href|src|srcset)=\"([^\"]+)\"", re.I)
 
 

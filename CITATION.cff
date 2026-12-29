@@ -8,8 +8,8 @@ abstract: >-
 type: software
 authors:
   - alias: alequab
-repository-code: "https://github.com/alequab/al-arabiya-arabic-on-github"
-url: "https://github.com/alequab/al-arabiya-arabic-on-github"
+repository-code: "https://github.com/alequab/arabic-on-github"
+url: "https://github.com/alequab/arabic-on-github"
 license: MIT
 keywords:
   - arabic

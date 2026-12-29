@@ -8,7 +8,7 @@
 // Run "web" first. Browser automation tools can paste it the same way. If Chrome or Edge refuses the paste, type
 // allow pasting, press Enter, then paste again.
 //
-// The phone mode copies what the app was seen doing (2026-11-27, tests T29-T35 of al-arabiya-arabic-on-github,
+// The phone mode copies what the app was seen doing (2026-11-27, tests T29-T35 of arabic-on-github,
 // matched against real phone screenshots of T29-T34): no dir="auto" on paragraphs (only dir="rtl" set by you counts),
 // no <picture>, no #gh-dark-mode-only / #gh-light-mode-only pictures, no math, no Mermaid.
 //

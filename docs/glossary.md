@@ -4,7 +4,7 @@
 
 &rlm;[English](#glossary) · [الدليل](ar/guide.md) · [المساهمة](../CONTRIBUTING.md)
 
-لكل مصطلح إنجليزي في هذا الدليل، ولأكثر ما يتكرر في الملفات التمهيدية، كلمة عربية واحدة. هذا الجدول يجمعها: المصطلح الإنجليزي، والكلمة المقترحة، ومعناها، والكلمات الأخرى التي رأيناها، ومصادرها، وحالها. فإن عرفت كلمة أصح أو مصدرًا أوثق، [فافتح مشكلة «مصطلح»](https://github.com/alequab/al-arabiya-arabic-on-github/issues/new?template=term.yml) واذكر المصطلح والكلمة التي تقترحها ومصدرها.
+لكل مصطلح إنجليزي في هذا الدليل، ولأكثر ما يتكرر في الملفات التمهيدية، كلمة عربية واحدة. هذا الجدول يجمعها: المصطلح الإنجليزي، والكلمة المقترحة، ومعناها، والكلمات الأخرى التي رأيناها، ومصادرها، وحالها. فإن عرفت كلمة أصح أو مصدرًا أوثق، [فافتح مشكلة «مصطلح»](https://github.com/alequab/arabic-on-github/issues/new?template=term.yml) واذكر المصطلح والكلمة التي تقترحها ومصدرها.
 
 ### الحال
 
@@ -234,7 +234,7 @@
 
 Each English term in this guide, and most terms that recur in READMEs, gets one Arabic word. The table above lists them: the English term, the proposed
 Arabic word, its meaning (in Arabic), other words we have seen, the sources, and a status. If you know a better word
-or a stronger source, [open a "Term" issue](https://github.com/alequab/al-arabiya-arabic-on-github/issues/new?template=term.yml)
+or a stronger source, [open a "Term" issue](https://github.com/alequab/arabic-on-github/issues/new?template=term.yml)
 with the term, your word and where it comes from.
 
 Status: ✔ agreed (at least one source, used throughout) · ○ in use, no source found yet · ✎ chosen over another word: the

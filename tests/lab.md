@@ -800,7 +800,7 @@ C ↓
 
 ### T37
 
-Commit messages. The evidence is on the branch `lab-commits` ([its commits](https://github.com/alequab/al-arabiya-arabic-on-github/commits/lab-commits))
+Commit messages. The evidence is on the branch `lab-commits` ([its commits](https://github.com/alequab/arabic-on-github/commits/lab-commits))
 and in the draft pull request #4, kept open as a test (not to be merged). GitHub shows commit titles and bodies left
 to right, left-aligned, the body in a code font, as plain text: no Markdown, no automatic direction, and a mark at
 the start of a line does not change it. Measured on github.com (2026-11-27):
@@ -893,7 +893,7 @@ A secret Gist with three files (`دليل-قصير.md`, `notes.txt`, `sample.py`
 ### T43
 
 Wiki (2026-11-27, after the repo went public; GitHub allows a wiki only in public repositories or on a paid plan).
-Pages: [Home](https://github.com/alequab/al-arabiya-arabic-on-github/wiki), `دليل-التثبيت`, `دليل-GitHub`,
+Pages: [Home](https://github.com/alequab/arabic-on-github/wiki), `دليل-التثبيت`, `دليل-GitHub`,
 `⁧دليل-GitHub-معزول⁩` (name in RLI…PDI), `_Sidebar.md`, `_Footer.md`. Measured on github.com.
 
 - ✘ Wiki pages get **no automatic direction**, like release notes: outside the RTL div an Arabic line is left to

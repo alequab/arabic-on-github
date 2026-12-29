@@ -2,8 +2,8 @@
 
 Use these rules whenever you write Arabic (or any right-to-left text) for GitHub: README and other Markdown files,
 issues, pull requests, comments, release notes, the repo About text, titles, labels and names. The files named here are in
-https://github.com/alequab/al-arabiya-arabic-on-github. From another repo, read them at
-`https://raw.githubusercontent.com/alequab/al-arabiya-arabic-on-github/main/` + the path. Each rule was tested on
+https://github.com/alequab/arabic-on-github. From another repo, read them at
+`https://raw.githubusercontent.com/alequab/arabic-on-github/main/` + the path. Each rule was tested on
 github.com (2026-11 and 2026-12); phone-app (Android) results come from real screenshots where the lab says so, otherwise
 from `code/page_audit.js`, which copies the app. Evidence: `tests/lab.md` (tests T1–T54). Full guide:
 `docs/en/guide.md` (English), `docs/ar/guide.md` (Arabic).
